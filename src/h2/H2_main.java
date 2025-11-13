@@ -6,6 +6,12 @@ public class H2_main
 	static int input;
 	public static void main(String[]args) 
 	{
+		input = 3;
+		x = false;
+		y = false;
+		a = false;
+		b = false;
+		c = false;
 		switch(input) 
 		{
 			case 0:
